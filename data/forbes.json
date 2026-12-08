@@ -1,6 +1,6 @@
 {
   "source": "https://www.forbes.com/councils/forbestechcouncil/people/alexgudilko/",
-  "checked": "2026-12-01",
+  "checked": "2026-12-08",
   "articles": [
     {
       "key": "2023/12/27/can-artificial-intelligence-replace-humans-an-engineering-perspective",
@@ -8,7 +8,7 @@
       "title": "Can Artificial Intelligence Replace Humans? An Engineering Perspective",
       "display_title": "Can Artificial Intelligence Replace Humans? An Engineering Perspective",
       "date": "2023-12-27",
-      "views": 11293
+      "views": 11294
     },
     {
       "key": "2023/10/02/iot-hardware-development-from-idea-to-profit",
@@ -48,7 +48,7 @@
       "title": "BOM: What It Is And Why You’ll Need One Sooner Than You Think",
       "display_title": "BOM: What It Is And Why You Will Need One Sooner Than You Think",
       "date": "2026-01-07",
-      "views": 100
+      "views": 101
     },
     {
       "key": "2025/07/09/before-you-build-critical-questions-you-should-ask-before-hardware-product-development",
